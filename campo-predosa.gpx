@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gpx creator="Garmin Explore App" version="1.1" xmlns:adv="http://www.garmin.com/xmlschemas/AdventuresExtensions/v1" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:gpxtrx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:trp="http://www.garmin.com/xmlschemas/TripExtensions/v1" xmlns:wptx1="http://www.garmin.com/xmlschemas/WaypointExtension/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.topografix.com/GPX/1/1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/WaypointExtension/v1 http://www8.garmin.com/xmlschemas/WaypointExtensionv1.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www8.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/ActivityExtension/v1 http://www8.garmin.com/xmlschemas/ActivityExtensionv1.xsd http://www.garmin.com/xmlschemas/AdventuresExtensions/v1 http://www8.garmin.com/xmlschemas/AdventuresExtensionv1.xsd http://www.garmin.com/xmlschemas/PressureExtension/v1 http://www.garmin.com/xmlschemas/PressureExtensionv1.xsd">
+	<metadata>
+		<name>Campo predosa</name>
+		<link href="http://www.garmin.com">
+			<text>Garmin International</text>
+		</link>
+		<time>2026-12-11T09:59:26Z</time>
+	</metadata>
+	<wpt lat="44.760926961898804" lon="8.626015782356262">
+		<ele>157.93907165527344</ele>
+		<time>2026-12-11T09:58:07Z</time>
+		<name>11 dic 2026, 10:57</name>
+		<sym>Flag, Blue</sym>
+		<extensions>
+			<gpxx:WaypointExtension>
+				<gpxx:SymbolColor>Blue</gpxx:SymbolColor>
+				<gpxx:SymbolStyle>1</gpxx:SymbolStyle>
+			</gpxx:WaypointExtension>
+		</extensions>
+	</wpt>
+	<wpt lat="44.76607871055603" lon="8.629508137702942">
+		<ele>148.14537048339844</ele>
+		<time>2026-12-11T09:55:45Z</time>
+		<name>11 dic 2026, 10:55</name>
+		<sym>Flag, Blue</sym>
+		<extensions>
+			<gpxx:WaypointExtension>
+				<gpxx:SymbolColor>Blue</gpxx:SymbolColor>
+				<gpxx:SymbolStyle>1</gpxx:SymbolStyle>
+			</gpxx:WaypointExtension>
+		</extensions>
+	</wpt>
+	<wpt lat="44.76429092884064" lon="8.627851605415344">
+		<ele>152.00259399414062</ele>
+		<time>2026-12-11T09:57:19Z</time>
+		<name>11 dic 2026, 10:57</name>
+		<sym>Flag, Blue</sym>
+		<extensions>
+			<gpxx:WaypointExtension>
+				<gpxx:SymbolColor>Blue</gpxx:SymbolColor>
+				<gpxx:SymbolStyle>1</gpxx:SymbolStyle>
+			</gpxx:WaypointExtension>
+		</extensions>
+	</wpt>
+	<wpt lat="44.76399755477905" lon="8.631795883178711">
+		<ele>151.8535919189453</ele>
+		<time>2026-12-11T09:51:26Z</time>
+		<name>11 dic 2026, 10:51</name>
+		<sym>Flag, Blue</sym>
+		<extensions>
+			<gpxx:WaypointExtension>
+				<gpxx:SymbolColor>Blue</gpxx:SymbolColor>
+				<gpxx:SymbolStyle>1</gpxx:SymbolStyle>
+			</gpxx:WaypointExtension>
+		</extensions>
+	</wpt>
+	<wpt lat="44.761844515800476" lon="8.634109258651733">
+		<ele>160.58038330078125</ele>
+		<time>2025-06-01T08:31:41Z</time>
+		<name>01 giu 2025, 10:31</name>
+		<sym>Flag, Blue</sym>
+		<extensions>
+			<gpxx:WaypointExtension>
+				<gpxx:SymbolColor>Blue</gpxx:SymbolColor>
+				<gpxx:SymbolStyle>1</gpxx:SymbolStyle>
+			</gpxx:WaypointExtension>
+		</extensions>
+	</wpt>
+</gpx>
