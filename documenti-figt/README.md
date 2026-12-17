@@ -7,7 +7,7 @@ Scaricati da www.figt.it il 17/12/2026. Fa fede sempre la versione pubblicata su
 |---|---|
 | REG_PLR_PCR_ed-8.pdf | **Regolamento di gioco PLR & PCR ed. 8 (31/01/2026)**: tipologie OBJ, finestre di attacco, punteggi, penalità. È il riferimento principale. |
 | Manuale-attuativo-organizzazione-PLR-PCR_v1.pdf | Doveri dell'organizzazione: autorizzazioni campo, soccorso, comunicazioni da inviare entro 7 giorni, staff arbitrale, aiuti (6–8 operatori per PCR), sospensione OBJ. |
-| Regolamento-Settore-Arbitrale-Ed.10.pdf | Ruoli e compiti degli arbitri (se presente: il download dal sito era instabile). |
+| Regolamento-Settore-Arbitrale-Ed.10.pdf | Ruoli e compiti degli arbitri. |
 | Regolamento-di-giustizia-sportiva_ed9.pdf | Ricorsi e sanzioni disciplinari. |
 | Regolamento-Comitati-Regional_12b.pdf | Gestione del calendario e delle tappe regionali. |
 
